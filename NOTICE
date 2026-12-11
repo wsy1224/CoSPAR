@@ -1,0 +1,13 @@
+CoSPAR
+Copyright 2026 Songyu Wu
+
+This product includes the following third-party software, vendored in-tree:
+
+MOSFHET - Optimized Software for FHE over the Torus
+  https://github.com/antoniocgj/MOSFHET
+  Copyright 2022 Antonio Guimaraes et al.
+  Licensed under the Apache License, Version 2.0 (see mosfhet/LICENSE)
+
+  The copy under ./mosfhet is unmodified. It was taken from the MOSFHET tree
+  distributed in antoniocgj/Fast-Amortized-Bootstrapping
+  (commit 8938ab5bd42a80c93ed5ee4caef36efbb01bf7ef).
